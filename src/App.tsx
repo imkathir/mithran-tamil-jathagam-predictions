@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { computeDossier, type BirthProfile, type Dossier, type PanchangamMode } from './engine';
 import { LangCtx, STRINGS, useT, pick, profileName, DEFAULT_PROFILE_NAME, type Lang } from './i18n';
 import ChartPair from './components/ChartPair';
+import GrahaVivaram from './components/GrahaVivaram';
 import GrahaInspector from './components/GrahaInspector';
 import StrengthPanel from './components/StrengthPanel';
 import DasaSection from './components/DasaSection';
@@ -176,7 +177,7 @@ function Shell() {
                   <h2>{pick(langStr.navChart, lang)}</h2>
                   <span className="ref">D1 · D9 · {dossier.profile.placeName}</span>
                 </div>
-                <ChartPair d={dossier} selId={selId} onSel={setSelId} />
+                <ChartPair d={dossier} selId={selId} onSel={setSelId} afterRasi={<GrahaVivaram d={dossier} />} />
                 <div style={{ height: 28 }} />
                 <GrahaInspector d={dossier} selId={selId} onSel={setSelId} />
               </section>

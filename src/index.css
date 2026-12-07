@@ -721,3 +721,27 @@ button, .planet-pill, .m36-cell, .dasa-seg, .modal-check {
 /* PDF: no truncation in 20-year tables */
 .p-tbl.d20-tbl td,.p-tbl.d20-tbl th{white-space:normal;word-break:break-word;overflow-wrap:anywhere}
 .p-tbl.d20-tbl td .cell-note{font-size:7.5px;color:#555}
+
+/* ---- கிரக நிலை, சாரம், ஆதிபத்தியம் & பரிவர்த்தனை — spec: white bg, #111827 ink, #D1D5DB borders ---- */
+.gv-wrap{margin:22px 0 6px;background:#FFFFFF;color:#111827;border:1px solid #D1D5DB;border-radius:14px;padding:16px}
+.gv-title{font-size:15px;font-weight:700;letter-spacing:.1px;color:#111827}
+.gv-box{margin-top:12px;border:1px solid #D1D5DB;border-radius:12px;overflow:hidden}
+.gv-box-title{padding:9px 12px;font-size:12.5px;font-weight:700;background:#FFFFFF;border-bottom:1px solid #D1D5DB}
+.gv-box-row{display:flex;flex-wrap:wrap;gap:6px 14px;padding:9px 12px;border-bottom:1px solid #D1D5DB;font-size:12.5px}
+.gv-box-row:last-child{border-bottom:none}
+.gv-box-label{font-weight:600;color:#111827;min-width:180px}
+.gv-box-val{color:#111827}
+.gv-scroll{margin-top:14px;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #D1D5DB;border-radius:12px}
+.gv-table{width:100%;min-width:860px;border-collapse:collapse;font-size:12px;color:#111827;background:#FFFFFF}
+.gv-table th,.gv-table td{border-bottom:1px solid #D1D5DB;padding:9px 11px;text-align:left;vertical-align:top;white-space:normal;word-break:break-word;overflow-wrap:anywhere}
+.gv-table th{font-size:11px;font-weight:700;background:#FFFFFF;border-bottom:1px solid #D1D5DB}
+.gv-table tr:last-child td{border-bottom:none}
+.gv-table .gv-lagna-row td{background:#FFFFFF;font-weight:600}
+.gv-table .gv-planet b{display:block}
+.gv-table .gv-deg{display:block;font-family:var(--mono,ui-monospace,monospace);font-size:11px;color:#374151;margin-top:2px}
+@media (max-width: 720px){
+  .gv-wrap{padding:12px;border-radius:12px}
+  .gv-box-row{flex-direction:column}
+  .gv-box-label{min-width:0}
+  .gv-table{min-width:780px}
+}
