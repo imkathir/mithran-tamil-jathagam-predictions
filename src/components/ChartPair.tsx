@@ -101,7 +101,7 @@ export function SIChart({ grid, grahaMap, title, meta, centerTop, centerLines, m
   );
 }
 
-export default function ChartPair({ d, selId, onSel, afterRasi }: { d: Dossier; selId: string | null; onSel: (id: string) => void; afterRasi?: React.ReactNode }) {
+export default function ChartPair({ d, selId, onSel }: { d: Dossier; selId: string | null; onSel: (id: string) => void }) {
   const lang = useLang();
   const t = useT();
   const [hoverId, setHoverId] = useState<string | null>(null);
@@ -213,8 +213,6 @@ export default function ChartPair({ d, selId, onSel, afterRasi }: { d: Dossier; 
           </div>
         )}
       </div>
-
-      {afterRasi}
 
       <SIChart
         grid={d.navamsaGrid}

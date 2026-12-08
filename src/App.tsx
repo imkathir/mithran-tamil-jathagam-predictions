@@ -177,9 +177,11 @@ function Shell() {
                   <h2>{pick(langStr.navChart, lang)}</h2>
                   <span className="ref">D1 · D9 · {dossier.profile.placeName}</span>
                 </div>
-                <ChartPair d={dossier} selId={selId} onSel={setSelId} afterRasi={<GrahaVivaram d={dossier} />} />
+                <ChartPair d={dossier} selId={selId} onSel={setSelId} />
                 <div style={{ height: 28 }} />
                 <GrahaInspector d={dossier} selId={selId} onSel={setSelId} />
+                <div style={{ height: 28 }} />
+                <GrahaVivaram d={dossier} />
               </section>
             )}
             {section === 'strength' && (
